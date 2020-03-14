@@ -4,4 +4,4 @@ ColorfulLifeRecord is an app that mange on your task. It can help you make a goo
 
 # Any Problem?
 
-if you find some bugs or have advice,please contact us:lang63720564@126.com
+if you find some bugs or have advice,please contact us:PhyllisMarksSfEv@yahoo.com
